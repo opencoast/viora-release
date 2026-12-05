@@ -1,16 +1,16 @@
 {
-  "version": "1.10.2",
-  "released": "2026-11-15",
+  "version": "1.11.0",
+  "released": "2026-12-05",
   "packages": [
     {
       "os": "darwin",
       "arch": "arm64",
-      "build": 18,
-      "file": "Viora-1.10.2-build.18-mac-arm64.zip",
-      "url": "https://github.com/opencoast/viora-release/releases/download/viora-v1.10.2-build.18/Viora-1.10.2-build.18-mac-arm64.zip",
-      "sha256": "15b2eb544737143c8ec07d4870960d9ccd3ef5e5ca10f41249d6e0b9ff00a5ab",
-      "size": 199504415,
-      "appSha256": "2f286bba080c71d4b26a8b77950ecbc6e438cbac8e98dc851d216973e93e979d"
+      "build": 19,
+      "file": "Viora-1.11.0-build.19-mac-arm64.zip",
+      "url": "https://github.com/opencoast/viora-release/releases/download/viora-v1.11.0-build.19/Viora-1.11.0-build.19-mac-arm64.zip",
+      "sha256": "6cdf24ac0a9c18e5e33b2d66390b4e8101688760d1c756d333981ec3f9b9edc1",
+      "size": 199699447,
+      "appSha256": "74b396df221657beb467006fd5964b893901210d99c2bda46d47a30334b0c0ab"
     },
     {
       "os": "darwin",
@@ -45,6 +45,7 @@
     "727d038a248f669db679d5602c9e4eb270bb07585552c7d2b2e340c194cdb8a9",
     "2f286bba080c71d4b26a8b77950ecbc6e438cbac8e98dc851d216973e93e979d",
     "a1aeb1b742cefe31179b981f1745e90163b204a32bb2b387ecb80e94da856850",
-    "dc945b17567d11e39ed98a5f90d8932f41dd62bacf6082cb70da4c84706a3d1e"
+    "dc945b17567d11e39ed98a5f90d8932f41dd62bacf6082cb70da4c84706a3d1e",
+    "74b396df221657beb467006fd5964b893901210d99c2bda46d47a30334b0c0ab"
   ]
 }
