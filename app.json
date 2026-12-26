@@ -25,12 +25,12 @@
     {
       "os": "windows",
       "arch": "x64",
-      "build": 19,
-      "file": "Viora-1.11.0-build.19-win-x64.exe",
-      "url": "https://github.com/opencoast/viora-release/releases/download/viora-v1.11.0-build.19/Viora-1.11.0-build.19-win-x64.exe",
-      "sha256": "be7d5ba70d8111eaf676b50ce2dcb26215e329c8d783b0d310f0892963d3a5c9",
-      "size": 206965373,
-      "appSha256": "5b81f5c8e549c688c5511668f2fc46a8a0f3c8a44357cbbe3427f06ea683b23d"
+      "build": 20,
+      "file": "Viora-1.11.1-build.20-win-x64.exe",
+      "url": "https://github.com/opencoast/viora-release/releases/download/viora-v1.11.1-build.20/Viora-1.11.1-build.20-win-x64.exe",
+      "sha256": "978334e0031e0cdbd0e50efe32df5f39bcdb4141c7cd16231c626cc11c946fa8",
+      "size": 215857716,
+      "appSha256": "2b3bc74f4c88cffaa4adf8edbbf76db75014b8f2f84a799ed482ecb3e55635d0"
     }
   ],
   "official": [
@@ -50,6 +50,7 @@
     "2ad2da910b3ed917b8794685833e35946c414ea01f7ffbe142e82f387b4d383d",
     "5b81f5c8e549c688c5511668f2fc46a8a0f3c8a44357cbbe3427f06ea683b23d",
     "03381dc19a7ec71f845f64404cd9f36b7c3d1d30b21fd12f30fa29ee00e687f7",
-    "062b1fe9241a1d255a2a1b7fa7a331f10c553c927a84aa5ed048376bcadd9073"
+    "062b1fe9241a1d255a2a1b7fa7a331f10c553c927a84aa5ed048376bcadd9073",
+    "2b3bc74f4c88cffaa4adf8edbbf76db75014b8f2f84a799ed482ecb3e55635d0"
   ]
 }
