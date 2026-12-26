@@ -226,7 +226,8 @@ footer{padding:clamp(2.5rem,6vh,4rem) 0; border-top:1px solid var(--line)}
         <ul>
           <li>Large folder trees open faster. The folder tree starts collapsed when you open or switch libraries.</li>
           <li>While browsing with the arrow keys, click the folder tree to move through folders. Move the pointer back onto the wall to continue from the highlighted card.</li>
-          <li>The desktop app now uses Electron 45.8.2 and includes a local server built with Go 1.27.5.</li>
+          <li>The desktop app now uses Electron 45.8.2. The bundled server and NAS image both use Go 1.27.5.</li>
+          <li>The new <a href="./#nas">NAS setup example</a> limits access to the NAS itself by default and enables <code>requireLibraryPasswords</code>. Each library needs a password before the server can start with this setting.</li>
         </ul>
       </section>
       <section class="group fixed">
@@ -239,7 +240,8 @@ footer{padding:clamp(2.5rem,6vh,4rem) 0; border-top:1px solid var(--line)}
       <div class="notes">
         <p class="eyebrow">Before you upgrade</p>
         <ul>
-          <li>This update is available for Apple Silicon, Intel Mac and Windows x64. You can keep using the 1.11.0 NAS server with the 1.11.1 desktop app. The 1.11.1 NAS image is pending.</li>
+          <li>Viora 1.11.1 build 20 is available for Apple Silicon, Intel Mac and Windows x64, and for NAS devices running Linux on amd64 or arm64.</li>
+          <li>On a NAS, pull <code>ghcr.io/opencoast/viora-server:1.11.1</code> and recreate the container with your existing mounts. Check your passwords and port bindings separately. The upgrade leaves existing settings unchanged.</li>
         </ul>
       </div>
     </div>
