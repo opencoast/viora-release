@@ -1116,18 +1116,17 @@ footer{padding:clamp(2.5rem,6vh,4rem) 0; border-top:1px solid var(--line); backg
         <p><b>Windows:</b> if SmartScreen stops the installer, choose <i>More info</i> &rarr; <i>Run anyway</i>.</p>
       </div>
       <div class="nas" id="nas">
-        <p><b>On a NAS.</b> The server is a Docker image for x86 (amd64) and ARM (arm64) machines. Put a <code>viora.json</code> in the config folder, then start it:</p>
+        <p><b>On a NAS.</b> The 1.11.1 desktop app works with the current 1.11.0 NAS image. The 1.11.1 NAS image is pending. The server is a Docker image for x86 (amd64) and ARM (arm64) machines. Put a <code>viora.json</code> in the config folder, then start it:</p>
         <pre><code>docker pull ghcr.io/opencoast/viora-server:latest
 docker run -d --name viora -p 127.0.0.1:8420:8420 \
   -v /volume1/docker/viora/data:/data \
   -v /volume1/docker/viora/config:/config:ro \
   -v /volume1/photos:/media/photos \
   ghcr.io/opencoast/viora-server:latest</code></pre>
-        <p><code>viora.json</code> lists the libraries, with folders as paths inside the container. Replace <code>change-me</code> with a unique password before starting the server. This example requires a password for every library.</p>
+        <p><code>viora.json</code> lists the libraries, with folders as paths inside the container. Replace <code>change-me</code> with a unique password before starting the server. Set a different password for each library. The 1.11.0 server accepts empty passwords, which leave the library open.</p>
         <pre><code>{
   "listen": ":8420",
   "dataDir": "/data",
-  "requireLibraryPasswords": true,
   "libraries": [
     { "id": "family", "name": "Family", "password": "change-me",
       "roots": [{ "path": "/media/photos" }] }
@@ -1141,9 +1140,9 @@ docker run -d --name viora -p 127.0.0.1:8420:8420 \
           <li><b>Volume keys.</b> Press ↑ or ↓ in the desktop video or music player to adjust volume in 5% steps. Hold the key to keep adjusting.</li>
           <li><b>Faster folder browsing.</b> Large folder trees open faster and start collapsed. While navigating with the arrow keys, click the folder tree to browse folders and move the pointer back to the wall to browse files.</li>
           <li><b>Video playback.</b> Quitting Viora stops active conversions. If a NAS takes too long to respond, Viora now identifies the timeout.</li>
-          <li><b>Security updates.</b> This release updates Electron and Go. The NAS setup example now requires library passwords and starts with local access only.</li>
+          <li><b>Security updates.</b> The desktop app includes updated versions of Electron and its bundled Go server.</li>
         </ul>
-        <p class="news-note">Upgrading a NAS? Pull the new image and recreate the container. Your existing passwords and port settings stay as configured.</p>
+        <p class="news-note">Using a NAS? You can update the desktop app now and keep your 1.11.0 server. The 1.11.1 NAS image is pending.</p>
         <a class="news-more" href="changelog.html">Everything that changed, version by version &rarr;</a>
       </div>
       <div class="trust">
