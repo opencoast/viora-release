@@ -17,14 +17,14 @@
     {
       "id": "doujin-galleries",
       "name": "Doujin galleries",
-      "version": "1.0.9",
+      "version": "1.1.0",
       "kind": "source",
       "summary": "Looks up books, artists and new works from gallery sites, and fills in a profile for someone you have already linked.",
       "author": "MattX",
       "apiVersion": 1,
-      "url": "https://github.com/opencoast/viora-release/releases/download/doujin-galleries-v1.0.9/doujin-galleries.vplugin",
-      "sha256": "6efb0024182ab61dc0fae6885ba047d8892382e63ad61716de06a86ecb83ae2b",
-      "size": 12279382,
+      "url": "https://github.com/opencoast/viora-release/releases/download/doujin-galleries-v1.1.0/doujin-galleries.vplugin",
+      "sha256": "cd0cddfe348e00906aa5b54dd547e50aad718a7ee5398e8789a003d8fcf2bf6c",
+      "size": 12293106,
       "viora": "\u003e=1.0.0"
     }
   ]
